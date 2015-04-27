@@ -1,6 +1,4 @@
-# $EB EXPR
-
-The first operand byte is the number of bytes to generate, and is <= `NUMLEN`. This is followed by a reverse polish notation expression. Operators include:
+$EB EXPR - The first operand byte is the number of bytes to generate, and is <= `NUMLEN`. This is followed by a reverse polish notation expression. Operators include:
 
 | Operator | Description |
 |:---------|:------------|
