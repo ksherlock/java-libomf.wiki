@@ -1,0 +1,1 @@
+$EC **ZPEXPR** - same as [$EB](EXPR), except that the bits are truncated to allow the final value to fit into the specified space must all be zero. If the truncated bytes are not zero, the linker will flag an error when the segment is processed. This is effectively a variable length implementation of a zero page protocol.
