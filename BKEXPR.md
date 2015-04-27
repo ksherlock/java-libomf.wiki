@@ -1,0 +1,2 @@
+
+$ED **BKEXPR** - same as [$EB](EXPR), except that the bits are truncated to allow the final value to fit into the specified space must match the corresponding bits in the current location counter. This allows checking to insure that an address is in the correct bank.
