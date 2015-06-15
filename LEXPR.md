@@ -1,0 +1,4 @@
+
+$F3 **LEXPR** - This record contains a 1-byte count followed by an expression. The expression is evaluated, and its value is truncated to the number of bytes specified in the count. The order of the truncation is from most significant to least significant. If the expression evaluates to a single label with a fixed, constant offset, and the label is in another segment, and that segment is a dynamic code segment, then the linker is allowed to create an entry for that label in the jump table segment. (The jump table segment provides a mechanism to allow dynamic loading of segments as they are needed.) Only a `JSL` instruction should generate an LEXPR record.
+
+_N.B. - MPW cross assembler tools tend to generate LEXPR whenever possible.  ORCA tools only generate LEXPR for JSL and use EXPR, RELEXPR, BKEXPR, etc._
