@@ -3,10 +3,10 @@ $E2 **RELOC** - This is a relocation record, used in the relocation dictionary o
 
 The first offset gives the location (relative to the start of the segment) of the number that is to be relocated. The second offset is the location of the reference relative to the start of the segment; that is, it is the value that the number would have if the segment it’s in started at address $000000. For example, suppose the segment includes the following lines:
 
-| location | line |
-|:---------|:------------|
-| 35       | `label anop` |
-| 400      | `lda label+4` |
+
+    $0035 label anop
+    ...
+    $0400       lda label+4
 
 which corresponds to the following values:
 
