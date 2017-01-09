@@ -1,0 +1,2 @@
+
+$F2 **LCONST** - This record contains a 4-byte count followed by absolute code or data. The count indicates the number of bytes of data. `LCONST` is similar to `CONST` except that it allows for a much greater number of data bytes.
