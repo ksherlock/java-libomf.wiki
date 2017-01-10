@@ -53,4 +53,27 @@ For example, if patches must be made at offsets 0020, 0030, 0140, and 0550 in th
 | 1 50    | the sixth 256-byte page has one patch at offset 50
 
 
-In the actual `SUPER` record, the patch count byte is the number of offsets minus one, and the skip count byte has the high bit set. A `SUPER INTERSEG1` record with the offsets in the preceding example would look like this;
+In the actual `SUPER` record, the patch count byte is the number of offsets minus one, and the skip count byte has the high bit set. A `SUPER INTERSEG1` record with the offsets in the preceding example would look like this:
+
+
+|||
+|-----------|------|
+| $F7       | opcode
+| $00000009 | number of bytes in the rest of the record
+| $02       | `INTERSEGl`-type `SUPER` record
+| $01       | the first 256-byte page has two patches
+| $20       | patch the load segment at offset $0020
+| $30       | patch the segment at $0030
+| $00       | the second page has one patch
+| $40       | patch the segment at $0140
+| $83       | skip the next three 256-byte pages
+| $00       | the sixth page has one patch
+| $50       | patch the segment at $0550
+
+
+A comparison with the `RELOC` record shows that a `SUPER RELOC` record is missing the offset of the reference. Similarly, the `SUPER INTERSEG1` through `SUPER INTERSEG12` records are missing the segment number and offset of the subroutine referenced. The offsets (which are two bytes long) are stored in the `LCONST` record at the "to be patched" location. For the `SUPER INTERSEG1` through `SUPER INTERSEG12` records, the segment number is stored in the third byte of the "to be patched" location.
+
+For example, if the example given in the discussion of the `INTERSEG` record were instead referenced through a `SUPER` `INTERSEG1` record, the value $0345 (the offset of the subroutine referenced) would be stored at offset $0721 in the load segment (the offset of the instruction's operand). The segment number ($0A) would be stored at offset $0723, as follows:
+
+    45 03 0A
+
