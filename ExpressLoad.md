@@ -2,6 +2,42 @@ ExpressLoad data is stored as the first segment.  It must have a segment name of
 
 The segment body consists of a single `LCONST` record.
 
+Header
+------
+| Offset | Size | Comment
+|--------|------| ---------|
+| $0000  | 4    | reserved - used for a linked list |
+| $0004  | 2    | number of entries - 1 |
+
+Header Entry Table
+------------------
+
+For each segment: (segments are re-arranged to put static segments first)
+
+|Offset|Size|Comment
+|------|----| ---------|
+|$0000 | 2  | relative segment offset |
+|$0002 | 2  | flags - reserved  |
+|$0004 | 4  | handle - reserved |
+
+Segment Number Conversion Table
+-------------------------------
+For each segment:
+
+|Offset|Size|Comment
+|------|----| ---------|
+|$0000 | 2  | actual segment number |
+
+
+Segment Headers
+---------------
+
+For each segment:
+
+|Offset|Size|Comment
+|------|----| ---------|
+|$0000 | 4  | `LCONST` file mark |
+
 
 
 See Also:
