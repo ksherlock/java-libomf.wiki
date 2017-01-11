@@ -5,4 +5,4 @@ The segment body consists of a single `LCONST` record.
 
 
 See Also:
-* Apple IIgs Technical Notes: #66: ExpressLoad Philosophy
+* [Apple IIgs Technical Notes: #66: ExpressLoad Philosophy](http://umich.edu/~archive/apple2/technotes/tn/iigs/TN.IIGS.066)
