@@ -58,7 +58,7 @@ For each segment:
 |..... | ...| reserved
 |..... | ...| name
 
-_n.b. -- mpw iigs linker does not generate the displacement to data field.  dumpobjiigs -d does not expect the displacement to data field.  ORCA/Linker and Express generate it._
+_n.b. -- mpw iigs linker does not generate the displacement to data field.  dumpobjiigs -d does not expect the displacement to data field.  ORCA/Linker and Express generate it. Expressload itself doesn't seem to care -- it uses the name displacement but not the data displacement._
 
 
 
