@@ -1,0 +1,1 @@
+$F1 **DS** - the operand is a `NUMLEN` byte number indicating how many zero bytes to insert in the file at the current location counter.
