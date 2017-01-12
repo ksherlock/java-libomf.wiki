@@ -1,0 +1,1 @@
+$01-$DF **CONST** - This record contains absolute data that needs no relocation. The operation code specifies how many bytes of data follow.
