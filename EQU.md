@@ -1,0 +1,1 @@
+$F0 **EQU** - same as [[GEQU]], except that this is a local label, significant only in data areas.
