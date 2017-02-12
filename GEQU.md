@@ -6,4 +6,6 @@ The second value is a one-byte value. It is the type attribute for the label, an
 
 The last field is a one-byte private flag, which indicates if the name is visible outside of the object module in which it appears (the value is zero) or only in the object file (the value is one).
 
-The value of the label is set to the value of the expression. See [[EXPR]] for a description of an expression. (In version 0 of the OMF, this expression was always represented as a `NUMLEN` byte constant value.)
+The value of the label is set to the value of the expression. See [[EXPR]] for a description of an expression. 
+
+*In version 0 of the OMF, this expression was always represented as a `NUMLEN` byte constant value.*
