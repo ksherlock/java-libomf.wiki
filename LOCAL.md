@@ -1,1 +1,1 @@
-$EF **LOCAL** - same as [GLOBAL](GLOBAL) except that it is a true local label, and is ignored by the link editor unless the module is a data area. In subroutines, it can be used for symbolic debugging.
+$EF **LOCAL** - same as [[GLOBAL]] except that it is a true local label, and is ignored by the link editor unless the module is a data area. In subroutines, it can be used for symbolic debugging.
