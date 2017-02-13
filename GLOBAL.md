@@ -1,4 +1,4 @@
-$EE **GLOBAL** - followed by a `LABLEN` byte label whose value is set to the current location counter. The name is followed by three fields.
+$E6 **GLOBAL** - followed by a `LABLEN` byte label whose value is set to the current location counter. The name is followed by three fields.
 
 The first field is the length attribute; it is a one-byte value in OMF versions 0 and 1, and a two-byte value in OMF version 2. If the value exceeds 255 in OMF version 0 or 1, or 65535 in OMF version 2, the value is set to 255 or 65535, respectively. This value indicates a field overflow.
 
