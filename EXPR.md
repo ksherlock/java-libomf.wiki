@@ -31,7 +31,7 @@ Operands are
 |:--------|:------------|
 | $80 | current location counter
 | $81 | `ABS` - followed by a `NUMLEN` byte absolute value
-| $82 | `WEAK` - followed by a `NUMLEN` byte weak reference label name
+| $82 | `WEAK` - followed by a `LABLEN` byte weak reference label name
 | $83 | reference to a `LABLEN` byte label in the operand, resolves as the label value
 | $84 | length attribute of the following `LABLEN` byte label
 | $85 | type attribute of the following `LABLEN` byte label
