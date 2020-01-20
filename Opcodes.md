@@ -24,7 +24,7 @@
 | [[STRONG]] | `$e5`    | object |
 | [[SUPER]] | `$f7`    | load |
 | [[USING]] | `$e4`    | object |
-| [[ZEXPR]] | `$ee`    | object |
+| [[ZPEXPR]] | `$ee`    | object |
 
 
 
