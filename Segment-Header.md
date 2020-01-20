@@ -72,6 +72,9 @@
 
 
 ## Type (version 0/1)
+
+### Bit 0-4:
+
 | | | 
 |-|-|
 | $00 | Code Segment |
@@ -82,3 +85,38 @@
 | $10 | [[Initialization Segment]] |
 | $11 | Absolute-Bank Segment |
 | $12 | [[Direct Page/Stack Segment]] |
+
+### Bit 5-7:
+
+| | | 
+|-|-|
+| 5 | 1 = position independent |
+| 6 | 1 = private |
+| 7 | 0 = static; 1 = dynamic |
+
+## Kind (version 2.1)
+
+### Bit 0-4:
+
+| | | 
+|-|-|
+| $00 | Code Segment |
+| $01 | Data Segment |
+| $02 | [[Jump-Table Segment]] |
+| $04 | [[Pathname Segment]] |
+| $08 | Library Dictionary Segment |
+| $10 | [[Initialization Segment]] |
+| $12 | [[Direct Page/Stack Segment]] |
+
+### Bit 5-15:
+
+| | | 
+|-|-|
+| 8 | 1 = bank relative segment |
+| 9 | 1 = skip segment |
+| 10 | 1 = reload segment |
+| 11 | 1 = absolute bank segment |
+| 12 | 1 = cannot be loaded in special memory |
+| 13 | 1 = position independent |
+| 14 | 1 = private |
+| 15 | 0 = static; 1 = dynamic |
