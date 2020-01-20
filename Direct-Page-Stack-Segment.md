@@ -1,4 +1,4 @@
-# Direct-Page/Stack Segments
+# Direct-Page/Stack Segment
 
 The Apple IIGS stack can be located anywhere in the lower 48 KB of bank $00 and can be any size up to 48 KB. The direct page is the Apple IIGS equivalent of the zero page of 8-bit Apple II computers; the direct page can also be located anywhere in the lower 48 KB of bank $00. Like the zero page, the direct page occupies 256 bytes of memory; on the Apple IIGS, however, a program can move its direct page while it is running. Consequently, a given program can use more than 256 bytes of memory for direct-page functions.
 
