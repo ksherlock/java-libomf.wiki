@@ -8,7 +8,7 @@
 | [[cRELOC]] | `$f5`    | load |
 | [[DS]] | `$f1`    | all |
 | [[END]] | `$00`    | all |
-| [[ENTRY]] | `$f4`    | runt-time library dictionary |
+| [[ENTRY]] | `$f4`    | run-time library dictionary |
 | [[EQU]] | `$f0`    | object |
 | [[EXPR]] | `$eb`    | object |
 | [[GEQU]] | `$e7`    | object |
