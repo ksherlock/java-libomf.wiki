@@ -69,3 +69,16 @@
 | ...    | ...  |
 | ...    | ...  | Load name |
 | ...    | 10   | Segment name |
+
+
+## Type (version 0/1)
+| | | 
+|-|-|
+| $00 | Code Segment |
+| $01 | Data Segment |
+| $02 | [[Jump-Table Segment]] |
+| $04 | [[Pathname Segment]] |
+| $08 | Library Dictionary Segment |
+| $10 | [[Initialization Segment]] |
+| $11 | Absolute-Bank Segment |
+| $12 | [[Direct Page/Stack Segment]] |
