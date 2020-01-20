@@ -16,7 +16,7 @@
 | $0018  | 4    | Alignment |
 | $001c  | 1    | Number sex |
 | ...    |     |  |
-| $0024  | ...    | Segment name |
+| $0024  | 10    | Segment name |
 
 ## Version 1:
 
