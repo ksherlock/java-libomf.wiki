@@ -1,0 +1,1 @@
+$E5 **STRONG** - followed by a LABLEN byte name to generate a strong reference to.  This does not generate code, but will flag an error if the routine cannot be found. Its effect is to ensure that the routine is included in the load module.
