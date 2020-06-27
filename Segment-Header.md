@@ -126,3 +126,12 @@ Version 2.1 is identical to version 2 but contains the Temp origin field (used b
 | 13 | 1 = position independent |
 | 14 | 1 = private |
 | 15 | 0 = static; 1 = dynamic |
+
+
+## Number Sex
+
+| | |
+|-|-|
+| 0 | Little Endian |
+| 1 | Big Endian |
+
