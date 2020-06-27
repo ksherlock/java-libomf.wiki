@@ -15,8 +15,8 @@
 | $0014  | 4    | Origin |
 | $0018  | 4    | Alignment |
 | $001c  | 1    | Number sex |
-| ...    |     |  |
-| $0024  | 10    | Segment name |
+| $001d  | 7    | _unused_ |
+| $0024  | 10   | Segment name |
 
 ## Version 1:
 
