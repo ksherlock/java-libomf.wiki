@@ -18,6 +18,8 @@
 | $001d  | 7    | Unused |
 | $0024  | 10   | Segment name |
 
+Version 0 is used by 8-bit ORCA/M 4.0.
+
 ## Version 1:
 
 | Offset | Size | Field | |
@@ -42,6 +44,9 @@
 | ...    | ...  |
 | ...    | ...  | Load name |
 | ...    | 10   | Segment name |
+
+
+Version 1 is used by 8-bit ORCA/M 4.1 and early version of 16-bit ORCA/M and APW.
 
 ## Version 2.1:
 
@@ -70,6 +75,7 @@
 | ...    | ...  | Load name |
 | ...    | 10   | Segment name |
 
+Version 2.1 is identical to version 2 but contains the Temp origin field (used by MPW IIgs cross development utilities).  As the displacement name/data fields will be accurate no special handling is needed.
 
 ## Type (version 0/1)
 
