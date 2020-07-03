@@ -42,8 +42,8 @@ Version 0 is used by 8-bit ORCA/M 4.0.
 | $0028  | 2    | Displacement name |
 | $002a  | 2    | Displacement data |
 | ...    | ...  |
-| ...    | ...  | Load name |
-| ...    | 10   | Segment name |
+| ...    | 10   | Load name |
+| ...    | ...  | Segment name |
 
 
 Version 1 is used by 8-bit ORCA/M 4.1 and early version of 16-bit ORCA/M and APW.
@@ -72,8 +72,8 @@ Version 1 is used by 8-bit ORCA/M 4.1 and early version of 16-bit ORCA/M and APW
 | $002a  | 2    | Displacement data |
 | $002c  | 5    | Temp origin | *optional* |
 | ...    | ...  |
-| ...    | ...  | Load name |
-| ...    | 10   | Segment name |
+| ...    | 10   | Load name |
+| ...    | ...  | Segment name |
 
 Version 2.1 is identical to version 2 but contains the Temp origin field (used by MPW IIgs cross development utilities).  As the displacement name/data fields will be accurate no special handling is needed.
 
