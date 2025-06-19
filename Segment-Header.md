@@ -70,7 +70,7 @@ Version 1 is used by 8-bit ORCA/M 4.1 and early version of 16-bit ORCA/M and APW
 | $0024  | 4    | Entry |
 | $0028  | 2    | Displacement name |
 | $002a  | 2    | Displacement data |
-| $002c  | 5    | Temp origin | *optional* |
+| $002c  | 4    | Temp origin | *optional* |
 | ...    | ...  |
 | ...    | 10   | Load name |
 | ...    | ...  | Segment name |
