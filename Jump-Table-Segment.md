@@ -16,7 +16,7 @@ The unloaded state of a jump-table segment entry contains the code that calls th
 * load-segment offset (four bytes)
 * `JSL` to jump-table load function (four bytes)
 
-The user ID field is reserved for the identification number assigned to the program by the UserlD Manager; until initial load time, this field is 0. The load-file number, load-segment number, and load-segment offset refer to the location of the external reference. The rest of the entry is a call to the System Loader jump-table load function (an internal routine), The user ID and the address of the load function are patched by the System Loader during initial load. See Chapter 8 for information about the jump-table load function. A load-file number of 0 indicates that there are no more entries in this jump-table segment. (There may be other jump-table segments for this program, however—each load file that is part of a program has its own jump-table segment.)
+The user ID field is reserved for the identification number assigned to the program by the UserID Manager; until initial load time, this field is 0. The load-file number, load-segment number, and load-segment offset refer to the location of the external reference. The rest of the entry is a call to the System Loader jump-table load function (an internal routine), The user ID and the address of the load function are patched by the System Loader during initial load. See Chapter 8 for information about the jump-table load function. A load-file number of 0 indicates that there are no more entries in this jump-table segment. (There may be other jump-table segments for this program, however—each load file that is part of a program has its own jump-table segment.)
 
 ## Loaded State
 
@@ -29,3 +29,47 @@ The loaded state of a jump-table segment entry is identical to the unloaded stat
 * `JML` to external reference (four bytes)
 
 *Note: In versions 1.0 and 2.0 of the OMF, the jump-table segment starts with eight bytes of zeros. In future versions of the OMF, these 0's may be eliminated.*
+
+*Note: The final entry (with a file number of zero) is usually truncated to 4 bytes (user ID / file number).
+
+### On Disk State:
+
+```
+User ID: $0000
+File Number: $0001
+Segment Number: $0010
+Offset: $00123456
+Code: jsl $000000
+```
+
+### Unloaded State:
+
+```
+User ID: $xxxx
+File Number: $0001
+Segment Number: $0010
+Offset: $00123456
+Code: jsl $yyyyyy
+```
+(where $xxxx is the user ID and $yyyyyy is a GS/OS loader function)
+
+### Loaded State
+```
+User ID: $xxxx
+File Number: $0001
+Segment Number: $0010
+Offset: $00123456
+Code: jml $zzzzzz
+```
+(where $xxxx is the user ID and $zzzzzz is the loaded segment number + offset)
+
+
+
+
+
+
+
+
+```
+
+ 
