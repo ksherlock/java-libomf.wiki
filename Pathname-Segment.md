@@ -12,4 +12,4 @@ The file number is a number assigned by the linker to a specific load file. File
 
 The file date and time are directory items retrieved by the linker during the link process. The System Loader compares these values with the directory of the run-time library file at run time. If they are not the same, the System Loader does not load the requested load segment, thus ensuring that the run-time library file used at link time is the same as the one loaded at execution time.
 
-The file pathname is the pathname of the load file, The pathname is listed as a Pascal-type string: that is, a length byte followed by an ASCII string. A pathname segment created by the linker may contain prefix designators.
+The file pathname is the pathname of the load file. The pathname is listed as a Pascal-type string: that is, a length byte followed by an ASCII string. A pathname segment created by the linker may contain prefix designators.
